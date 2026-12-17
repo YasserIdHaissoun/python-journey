@@ -5,4 +5,5 @@ fruits = {
     "orange" : 80
 }
 if fruit in fruits:
+    
     print(fruits[fruit])
