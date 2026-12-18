@@ -22,7 +22,6 @@ def main():
             break
 
         except (ValueError, ZeroDivisionError):
-            
             pass
 
 
