@@ -8,9 +8,10 @@ while amount_due > 0:
 
     if coin == 25:
         amount_due = amount_due - coin
-        
+
     elif coin == 10:
         amount_due = amount_due - coin
+        
     elif coin == 5:
         amount_due = amount_due - coin
 
