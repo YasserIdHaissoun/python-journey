@@ -14,8 +14,9 @@ elif file.endswith(".pdf"):
 
 elif file.endswith(".txt"):
     print("text/plain")
-    
+
 elif file.endswith(".zip"):
     print("application/zip")
+    
 else:
     print("application/octet-stream")
