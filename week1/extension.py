@@ -5,9 +5,10 @@ if file.endswith(".gif"):
 
 elif file.endswith(".jpg") or file.endswith(".jpeg"):
     print("image/jpeg")
-    
+
 elif file.endswith(".png"):
     print("image/png")
+    
 elif file.endswith(".pdf"):
     print("application/pdf")
 elif file.endswith(".txt"):
