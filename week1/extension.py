@@ -2,6 +2,7 @@ file = input().strip().lower()
 
 if file.endswith(".gif"):
     print("image/gif")
+    
 elif file.endswith(".jpg") or file.endswith(".jpeg"):
     print("image/jpeg")
 elif file.endswith(".png"):
