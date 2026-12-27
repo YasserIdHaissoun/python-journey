@@ -1,4 +1,5 @@
 s = input()
+
 for c in s:
     if c.isupper():
       print("_", end="")
