@@ -1,4 +1,5 @@
 time = input()
+
 hours, minutes = time.split(":")
 hours = int(hours)
 minutes = int(minutes)
